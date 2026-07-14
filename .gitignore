@@ -1,0 +1,12 @@
+# Build output
+FiveM/build/
+
+# Precompiled headers / intermediates
+*.pch
+*.obj
+*.ipch
+
+# Visual Studio
+.vs/
+*.user
+*.suo
