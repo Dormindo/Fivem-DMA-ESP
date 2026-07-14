@@ -1,6 +1,5 @@
 # Build output (keep required .dlls)
 FiveM/build/intermediate/
-FiveM/build/*.exe
 FiveM/build/*.pdb
 
 # Precompiled headers / intermediates
